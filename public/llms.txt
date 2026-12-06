@@ -20,7 +20,7 @@
 - C unit: 8 x 15 x 8 ft, $65/mo before payment fees, open to rent
 - D unit: 9 x 16 x 8 ft, $75/mo before payment fees, open to rent
 - G unit: 10 x 16 x 8 ft, $85/mo before payment fees, open to rent
-- B unit: 10 x 20 x 9 ft, $95/mo before payment fees, waitlist
+- B unit: 10 x 20 x 9 ft, $95/mo before payment fees, open to rent
 - F unit: 11 x 20 x 9 ft, $100/mo before payment fees, waitlist
 - S unit: 14 x 26 x 11 ft, $145/mo before payment fees, open to rent
 - E unit: 12 x 30 x 11 ft, $150/mo before payment fees, waitlist
