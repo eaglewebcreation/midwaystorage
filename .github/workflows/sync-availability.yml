@@ -1,8 +1,9 @@
 name: Sync unit availability from CCStorage
 
 # Once an hour, read the public CCStorage rental pages. If any unit switched between
-# "Rent Now" and "Join Waiting List", update site-config.json, rebuild, and push both the
-# production build (main) and the noindexed preview build (preview branch).
+# "Rent Now" and "Join Waiting List", update site-config.json, rebuild, and push the
+# production build (main, and the live branch that midwaystoragewy.com deploys from)
+# and the noindexed preview build (preview branch).
 # If a page can't be read, nothing changes and this run fails, so the site keeps its last labels.
 
 on:
@@ -61,6 +62,13 @@ jobs:
           ref: preview
           path: preview-out
 
+      - name: Check out the live branch
+        if: steps.sync.outputs.changed == 'true'
+        uses: actions/checkout@v4
+        with:
+          ref: live
+          path: live-out
+
       - name: Rebuild and push
         if: steps.sync.outputs.changed == 'true'
         env:
@@ -79,6 +87,9 @@ jobs:
           git add site-config.json public
           git commit -qm "Availability from CCStorage: $SUMMARY"
           git push -q origin HEAD:main
+          find live-out -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          cp -r public/. live-out/
+          (cd live-out && git add -A && git commit -qm "Live: availability from CCStorage: $SUMMARY" && git push -q origin HEAD:live)
           cd preview-out
           git add -A
           git commit -qm "Preview: availability from CCStorage: $SUMMARY"
