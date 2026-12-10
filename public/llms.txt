@@ -1,6 +1,6 @@
 # Midway Storage
 
-> Drive-up self storage units and outdoor parking on US-310 in Lovell, Wyoming (Big Horn Basin). Eleven unit sizes from 8x15 to 14x45 ft, up to 15 ft tall. 24/7 access, no long-term commitment, rent and pay online.
+> Drive-up self storage units and outdoor parking on US-310 in Lovell, Wyoming (Big Horn Basin). Twelve unit sizes from 8x15 to 14x45 ft, up to 15 ft tall. 24/7 access, no long-term commitment, rent and pay online.
 
 ## Business facts
 - Name: Midway Storage, a division of Asset Holdings LLC
@@ -15,7 +15,7 @@
 - Heated: the drive-up units are not heated
 - Google rating: 4.9 from 38 reviews
 
-## Units and monthly prices (as of November 2026)
+## Units and monthly prices (as of December 2026)
 - A unit: 9 x 15 x 8 ft, $65/mo before payment fees, waitlist
 - C unit: 8 x 15 x 8 ft, $65/mo before payment fees, open to rent
 - D unit: 9 x 16 x 8 ft, $75/mo before payment fees, open to rent
@@ -27,6 +27,7 @@
 - M unit: 14 x 30 x 14 ft, $155/mo before payment fees, open to rent
 - L unit: 14 x 34 x 14 ft, $165/mo before payment fees, open to rent
 - XL unit: 14 x 45 x 15 ft, $225/mo before payment fees, waitlist
+- Shop storage unit: 12 x 40 x 12 ft, $250/mo before payment fees, waitlist
 - Outside parking: 8 x 25 ft, $75/mo before payment fees, waitlist
 
 ## Drive times to the facility (fastest Google Maps route)

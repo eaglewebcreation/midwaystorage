@@ -38,6 +38,7 @@ STORAGE_TYPES = {
     "M": "sut_c251ca667f50bbe522546cf66bc7f58b",
     "S": "sut_76263921f2cd70d1187e3286a4f03a93",
     "XL": "sut_6146cfc167c6e0ddffbd7e352731b49a",
+    "SHOP": "sut_a7c75da29271d6b12410c872f2088419",
     "PARK": "sut_647a3cd7344759d3c9cbb4f0f109a28d",
 }
 

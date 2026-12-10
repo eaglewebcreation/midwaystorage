@@ -237,7 +237,7 @@ def business_schema():
         "logo": SITE + "/assets/img/logo-640.png",
         "image": [SITE + "/assets/img/exterior-blue-1045.jpg", SITE + "/assets/img/unit-l12-593.jpg"],
         "description": "Drive-up storage units and outdoor parking on US-310 in Lovell, Wyoming. "
-                       "Eleven unit sizes from 8x15 to 14x45, units up to 15 ft tall, 24/7 access, no long-term "
+                       "Twelve unit sizes from 8x15 to 14x45, units up to 15 ft tall, 24/7 access, no long-term "
                        "commitment, rent and pay online.",
         "telephone": C["phoneTel"],
         "address": {"@type": "PostalAddress", "streetAddress": C["street"], "addressLocality": C["city"],
@@ -458,10 +458,6 @@ def pic(name, w_small, w_big, alt, w, h, sizes="(max-width: 820px) 100vw, 50vw",
 
 
 # ---------------------------------------------------------------- general FAQ
-def office_hours_html():
-    return html.escape(K["officeHours"]) if K.get("officeHours") else ph("office hours (when someone answers the phone)")
-
-
 FAQ = [
     ("How do I rent a storage unit?",
      f'<p>Pick a size on our <a href="{RENT}">online rental page</a> and follow the steps there, any time of day. '
@@ -491,8 +487,8 @@ FAQ = [
     ("Do you have outdoor parking?",
      "<p>Yes, 8 x 25 foot outdoor spaces for trailers and vehicles. They are open, unsecured spaces, not inside a "
      "building.</p>", "parking"),
-    ("When can I reach someone in the office?",
-     f'<p>Call <a href="{TEL}">{PHONE}</a>. Office hours: {office_hours_html()}</p>', "office"),
+    ("How do I reach someone?",
+     f'<p>Call <a href="{TEL}">{PHONE}</a> or email <a href="mailto:{html.escape(K["email"])}">{html.escape(K["email"])}</a>.</p>', "office"),
     ("Where are you located?",
      f"<p>{ADDR_LINE}, on US-310 just west of downtown Lovell, between Lovell and Cowley. "
      f'<a href="{DIRECTIONS}">Get directions</a>.</p>', "location"),
@@ -618,7 +614,7 @@ def build_units():
         + (f'<td class="st-rent">Open to rent</td></tr>' if u["status"] == "rent" else '<td class="st-wait">Waitlist</td></tr>')
         for u in C["units"])
     trail = [("Home", "/"), ("Units &amp; Prices", "/storage-units/")]
-    body = f'''{page_hero("Units &amp; prices", "Storage unit sizes and prices", f"Eleven drive-up unit sizes and outdoor parking at Midway Storage in Lovell. Prices below are base monthly rent as of {AS_OF}, before payment fees.", trail)}
+    body = f'''{page_hero("Units &amp; prices", "Storage unit sizes and prices", f"Twelve unit sizes and outdoor parking at Midway Storage in Lovell. Prices below are base monthly rent as of {AS_OF}, before payment fees.", trail)}
 <section class="section" aria-labelledby="std-h">
   <div class="wrap">
     <div class="section-head"><h2 id="std-h">Drive-up storage units</h2>
@@ -626,7 +622,7 @@ def build_units():
     <ul class="filters" hidden aria-label="Filter units">
       <li><button type="button" data-filter="all" aria-pressed="true">All sizes</button></li>
       <li><button type="button" data-filter="small" aria-pressed="false">Small (8 ft tall)</button></li>
-      <li><button type="button" data-filter="medium" aria-pressed="false">Medium (9 to 11 ft)</button></li>
+      <li><button type="button" data-filter="medium" aria-pressed="false">Medium (9 to 12 ft)</button></li>
       <li><button type="button" data-filter="tall" aria-pressed="false">RV &amp; boat (14 ft+)</button></li>
       <li><button type="button" data-filter="open" aria-pressed="false">Open to rent now</button></li>
     </ul>
@@ -664,7 +660,7 @@ def build_units():
 </section>
 {cta_band("Found your size?", "Rent it online now, or call and we will help you pick.")}'''
     page("/storage-units/", "Storage Unit Sizes & Prices in Lovell, WY | Midway",
-         f"Monthly prices for 11 drive-up storage unit sizes and outdoor parking at Midway Storage in Lovell, WY. Rent or join a waitlist online.",
+         f"Monthly prices for 12 storage unit sizes and outdoor parking at Midway Storage in Lovell, WY. Rent or join a waitlist online.",
          body, current="/storage-units/", schema=[breadcrumb_schema(trail)])
 
 
@@ -679,11 +675,10 @@ def build_contact():
       <div class="nap-card">
         <h2 id="nap-h">Midway Storage</h2>
         <dl>
-          <dt>Address</dt><dd>{C["street"]}<br>{C["city"]}, {C["region"]} {C["zip"]}<!-- TODO: confirm with owner: Google lists 1780 US-310, the rental site lists 1775 US Highway 310 --></dd>
+          <dt>Address</dt><dd>{C["street"]}<br>{C["city"]}, {C["region"]} {C["zip"]}</dd>
           <dt>Phone</dt><dd><a href="{TEL}">{PHONE}</a></dd>
           <dt>Email</dt><dd>{email}</dd>
           <dt>Unit access</dt><dd>24 hours a day, 7 days a week</dd>
-          <dt>Office</dt><dd>{office_hours_html()}</dd>
         </dl>
         <div class="btn-row mt"><a class="btn btn-red" href="{RENT}">Rent a Unit</a><a class="btn btn-line" href="{SIGNIN}">Pay Bill</a></div>
       </div>
@@ -952,7 +947,7 @@ def build_root_files():
     pages = "\n".join(f"- {SITE}{p}" for p in PAGES)
     (PUB / "llms.txt").write_text(f"""# Midway Storage
 
-> Drive-up self storage units and outdoor parking on US-310 in Lovell, Wyoming (Big Horn Basin). Eleven unit sizes from 8x15 to 14x45 ft, up to 15 ft tall. 24/7 access, no long-term commitment, rent and pay online.
+> Drive-up self storage units and outdoor parking on US-310 in Lovell, Wyoming (Big Horn Basin). Twelve unit sizes from 8x15 to 14x45 ft, up to 15 ft tall. 24/7 access, no long-term commitment, rent and pay online.
 
 ## Business facts
 - Name: Midway Storage, a division of {C["legalName"]}

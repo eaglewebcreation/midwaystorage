@@ -1,5 +1,5 @@
 {
-  "_note": "Owner facts for the Midway Storage site. Edit here, then run python3 tools/build_site.py. Prices were read from the CCStorage rental pages on 2026-11-21.",
+  "_note": "Owner facts for the Midway Storage site. Edit here, then run python3 tools/build_site.py. Prices were checked against the CCStorage rental page on 2026-12-10.",
   "siteUrl": "https://midwaystoragewy.com",
   "name": "Midway Storage",
   "legalName": "Asset Holdings LLC",
@@ -13,14 +13,14 @@
   "lng": -108.4402523,
   "rentUrl": "https://midwaystorage.ccstorage.com/find_units/loc_5a534a739fbe3eda662020b16b544b64",
   "signInUrl": "https://midwaystorage.ccstorage.com/session/new",
-  "pricesAsOf": "November 2026",
+  "pricesAsOf": "December 2026",
   "google": {
     "rating": "4.9",
     "count": 38
   },
   "CONFIRM": {
-    "_note": "null = not confirmed by the owner yet; the site shows a visible placeholder.",
-    "email": null,
+    "_note": "null = not confirmed by the owner yet. Dec 10: Talon confirmed address 1780 US-310, email, and that there are no office hours.",
+    "email": "workman_rod@yahoo.com",
     "officeHours": null,
     "sinceYear": null,
     "ownerNames": null
@@ -150,6 +150,17 @@
       "rent": "225"
     },
     {
+      "id": "SHOP",
+      "name": "Shop storage unit",
+      "w": 12,
+      "d": 40,
+      "h": 12,
+      "card": "259.98",
+      "ach": "254.38",
+      "status": "waitlist",
+      "rent": "250"
+    },
+    {
       "id": "PARK",
       "name": "Outside parking",
       "w": 8,
@@ -163,5 +174,5 @@
       "rent": "75"
     }
   ],
-  "priceNote": "Base monthly rent before card or ACH payment fees. Owner (via Talon, Nov 21) confirmed A/C = $65; the rest backed out of CCStorage card totals (card = rent x 1.04, ACH = rent x 1.0175)."
+  "priceNote": "Base monthly rent before card or ACH payment fees. Owner (via Talon, Nov 21) confirmed A/C = $65; the rest backed out of CCStorage card totals (card = rent x 1.04, ACH = rent x 1.0175). Dec 10: all card/ACH totals re-checked on CCStorage and unchanged; 12x40 Shop storage added back (Talon pointed to that page for prices)."
 }
