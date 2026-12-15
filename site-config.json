@@ -21,6 +21,7 @@
   "CONFIRM": {
     "_note": "null = not confirmed by the owner yet. Dec 10: Talon confirmed address 1780 US-310, email, and that there are no office hours.",
     "email": "workman_rod@yahoo.com",
+    "ga4MeasurementId": "G-JLN9TSR181",
     "officeHours": null,
     "sinceYear": null,
     "ownerNames": null
