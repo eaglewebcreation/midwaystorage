@@ -389,8 +389,8 @@ def page(path, title, desc, body, *, current=None, schema=(), door=False, noinde
     ga = ""
     if K.get("ga4MeasurementId"):
         g = html.escape(K["ga4MeasurementId"])
-        ga = (f'<script async src="https://www.googletagmanager.com/gtag/js?id={g}"></script>'
-              f"<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments)}}"
+        ga = (f'<script async src="https://www.googletagmanager.com/gtag/js?id={g}"></script>\n'
+              f"<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}"
               f"gtag('js',new Date());gtag('config','{g}');</script>")
     og = SITE + "/assets/img/share-1200x630.jpg"
     t, d = html.escape(title), html.escape(desc)
